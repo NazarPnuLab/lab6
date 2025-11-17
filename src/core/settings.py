@@ -174,3 +174,5 @@ CSRF_TRUSTED_ORIGINS = [
     'https://*',
     'http://*',
 ]
+
+#TEST DEV
